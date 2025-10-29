@@ -206,7 +206,7 @@ const showWeatherData = async (cidade) => {
     console.log("Erro ao carregar imagem do Unsplash:", error);
   }
 
-  document.body.style.backgroundRepeat = "no repeat";
+  document.body.style.backgroundRepeat = "repeat";
   document.body.style.backgroundSize = "auto";
 
   //forecast
